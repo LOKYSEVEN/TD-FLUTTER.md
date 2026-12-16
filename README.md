@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my_project
 
 A new Flutter project.
@@ -15,3 +16,10 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+# TD-FLUTTER.md
+KAMON jean henoc 
+GNANGBE N'te sara
+licence 3 MIAGE
+Groupe 2
+>>>>>>> 62908dd025e86effece9a265b9c4cc41ea663011
